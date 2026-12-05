@@ -112,6 +112,9 @@ This project will use [Semantic Versioning](https://semver.org/) starting at
 
 ### Changed
 
+- **Repository-name sweep**: audited the maintained docs for the 2026-12-05
+  repository renames; no doc names a renamed repository URL, Edict or
+  Amblicit, and every `jedit` hit is the target id, its default root or a path.
 - **Markdown lint baseline**: added a repository Markdown lint config, wrapped
   README prose, and cleaned old changelog style drift so the roadmap, bearing,
   README, and changelog pass `markdownlint-cli2` together.
